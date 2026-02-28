@@ -185,8 +185,8 @@ const FilterPage = () => {
     } else {
       newParams.set("district", val);
     }
-    setSearchParams(newParams);
-    // Close sidebar on mobile after final selection for better UX
+    setSearchParams(newParams); 
+    
     setTimeout(() => setIsSidebarOpen(false), 300);
   };
 
