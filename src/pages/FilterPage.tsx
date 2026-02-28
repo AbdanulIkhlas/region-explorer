@@ -186,7 +186,7 @@ const FilterPage = () => {
       newParams.set("district", val);
     }
     setSearchParams(newParams); 
-    
+
     setTimeout(() => setIsSidebarOpen(false), 300);
   };
 
@@ -334,7 +334,7 @@ const FilterPage = () => {
                 className="md:hidden mt-2 px-6 py-2.5 bg-blue-600 text-white rounded-lg font-medium text-sm shadow-md hover:bg-blue-700 active:scale-95 transition-all w-full flex justify-center items-center gap-2"
               >
                 <Building2 className="w-4 h-4" />
-                Buka Filter Regiones
+                Buka Filter Region
               </button>
             </div>
           ) : (
