@@ -1,4 +1,4 @@
-import React, { useMemo } from "react";
+import { useMemo } from "react";
 import { createBrowserRouter, RouterProvider } from "react-router-dom";
 import FilterLayout from "../components/FilterLayout";
 import regionData from "../data/indonesia_regions.json";
