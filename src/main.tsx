@@ -1,10 +1,10 @@
 import React from "react";
 import ReactDOM from "react-dom/client";
-import FilterPage from "./pages/FilterPage";
 import "./index.css";
+import Router from "./router/Router";
 
 ReactDOM.createRoot(document.getElementById("root") as HTMLElement).render(
   <React.StrictMode>
-    <FilterPage />
+    <Router />
   </React.StrictMode>,
 );
